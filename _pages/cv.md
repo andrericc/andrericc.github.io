@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+[Download the CV as PDF]({{ base_path }}/files/Andrea_Ricci_CV.pdf)
+
 Education
 ======
 * **MSc in Artificial Intelligence and Robotics**, Sapienza University of Rome, Sep 2024 – Mar 2027 (expected)
