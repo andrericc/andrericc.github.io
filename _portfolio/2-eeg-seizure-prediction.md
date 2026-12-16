@@ -19,4 +19,6 @@ header:
 
 <p align="center"><img src="/images/projects/eeg_pipeline.jpg" alt="Pipeline overview" width="760"/></p>
 
-[Code and paper on GitHub](https://github.com/andrericc/eeg-seizure-prediction-wpe) · With G. Scarponi (equal contribution). A version of this work is under review.
+**Note on the results:** the polarity calibration uses each patient's own labeled recordings, so these numbers describe a patient-calibrated setting, not a zero-shot predictor. The follow-up study [*Seizure coverage and warning burden after a single-event update of scalp EEG models*](/publication/single-event-update-seizure-forecasting/) (under review) revisits the problem under strictly chronological evaluation.
+
+[Code and report on GitHub](https://github.com/andrericc/eeg-seizure-prediction-wpe) · Course project with G. Scarponi (equal contribution).

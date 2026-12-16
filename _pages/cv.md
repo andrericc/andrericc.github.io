@@ -28,8 +28,8 @@ Projects
   * Graph autoencoder on 3D scene graphs that flags unsafe user commands before a TIAGo robot executes them (ROC-AUC 0.85), trained on 8k interactions labeled offline by an LLM.
   * Deployed on the real robot with speech recognition, adult/child-adaptive responses and spoken explanations; extended in simulation with Nav2 navigation and YOLOv8 object verification.
 * **Epileptic seizure prediction from EEG** · signal processing, scikit-learn · [code](https://github.com/andrericc/eeg-seizure-prediction-wpe)
-  * Explainable pipeline based on Wavelet Packet Entropy with patient-specific polarity calibration; predicted 42 of 44 seizures with a median warning time of 27 minutes.
-  * Leave-one-patient-out validation, ablation study and Wilcoxon tests on the CHB-MIT database.
+  * Explainable pipeline based on Wavelet Packet Entropy and a Random Forest, with patient-specific polarity calibration, evaluated leave-one-patient-out on the CHB-MIT database with an ablation study and Wilcoxon tests.
+  * Basis of a follow-up study, now under review, on updating cross-patient models with a patient's first seizure under strictly chronological evaluation.
 * **Personalizing text-to-image diffusion models** · PyTorch, Diffusers · [code](https://github.com/andrericc/text-to-image-personalization)
   * Compared DreamBooth, LoRA and Custom Diffusion on Stable Diffusion with CLIP and DINO metrics, memory and training time.
   * Ported Custom Diffusion to a single NVIDIA H200 (CUDA stack upgrade, patched training pipeline).

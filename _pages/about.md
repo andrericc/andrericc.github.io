@@ -21,7 +21,7 @@ I study how to align EEG and fMRI recordings of the same people to capture brain
 Selected projects
 ------
 - **[Semantic hazard detection for a TIAGo robot](/portfolio/hri-hazard-detection/)**: a graph autoencoder on 3D scene graphs that refuses dangerous commands before the robot executes them, deployed on a real robot with a voice interface.
-- **[Epileptic seizure prediction from EEG](/portfolio/eeg-seizure-prediction/)**: an explainable pipeline based on Wavelet Packet Entropy, evaluated leave-one-patient-out on the CHB-MIT database.
+- **[Epileptic seizure prediction from EEG](/portfolio/eeg-seizure-prediction/)**: an explainable pipeline based on Wavelet Packet Entropy, evaluated leave-one-patient-out on the CHB-MIT database, and the starting point of a [follow-up paper now under review](/publication/single-event-update-seizure-forecasting/).
 - **[Personalizing text-to-image diffusion models](/portfolio/text-to-image-personalization/)**: DreamBooth, LoRA and Custom Diffusion compared on quality and GPU cost.
 - **[SilkwormNet](/portfolio/silkwormnet/)**: lightweight models for feeding detection and annotation-free segmentation in silkworm rearing.
 
