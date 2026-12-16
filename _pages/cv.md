@@ -11,54 +11,52 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **MSc in Artificial Intelligence and Robotics**, Sapienza University of Rome, Sep 2024 – Mar 2027 (expected)
+  * Programme taught entirely in English
+  * Thesis: *Multimodal EEG–fMRI representation learning of brain states*. Supervisor: Prof. Danilo Comminiello
+* **BSc in Computer Engineering**, University of Florence, 2024
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
+<ul>{% for post in site.publications reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
+
+Projects
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
+* **Semantic hazard detection for safe human-robot interaction** · ROS 2, PyTorch Geometric, LLMs · [code](https://github.com/andrericc/semantic-hazard-detection-hri)
+  * Graph autoencoder on 3D scene graphs that flags unsafe user commands before a TIAGo robot executes them (ROC-AUC 0.85), trained on 8k interactions labeled offline by an LLM.
+  * Deployed on the real robot with speech recognition, adult/child-adaptive responses and spoken explanations; extended in simulation with Nav2 navigation and YOLOv8 object verification.
+* **Epileptic seizure prediction from EEG** · signal processing, scikit-learn · [code](https://github.com/andrericc/eeg-seizure-prediction-wpe)
+  * Explainable pipeline based on Wavelet Packet Entropy with patient-specific polarity calibration; predicted 42 of 44 seizures with a median warning time of 27 minutes.
+  * Leave-one-patient-out validation, ablation study and Wilcoxon tests on the CHB-MIT database.
+* **Personalizing text-to-image diffusion models** · PyTorch, Diffusers · [code](https://github.com/andrericc/text-to-image-personalization)
+  * Compared DreamBooth, LoRA and Custom Diffusion on Stable Diffusion with CLIP and DINO metrics, memory and training time.
+  * Ported Custom Diffusion to a single NVIDIA H200 (CUDA stack upgrade, patched training pipeline).
+* **SilkwormNet: computer vision for silkworm rearing** · PyTorch, OpenCV, SAM · [code](https://github.com/andrericc/silkwormnet)
+  * Feeding detection with four classifiers (MobileViTv2: 96% accuracy with 4.4M parameters).
+  * Annotation-free segmentation: U-Net trained on pseudo-labels from K-Means, CLAHE/HSV thresholding and SAM.
+
+Skills
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
+* **Machine learning:** PyTorch, PyTorch Geometric, scikit-learn, Hugging Face (Transformers, Diffusers), representation learning, generative models, graph neural networks, optimal transport
+* **Neural signals:** EEG and fMRI processing, MNE, nilearn, wavelet analysis, statistical testing
+* **Computer vision:** segmentation, classification, OpenCV, Segment Anything
+* **Robotics:** ROS 2, Nav2, Gazebo
+* **Programming and tools:** Python, Java, SQL, Git, Docker, Linux
+
+Honors and activities
 ======
-* Currently signed in to 43 different slack teams
+* **Top performer in an LLM red-teaming challenge**, *Seminars in AI*, Sapienza University of Rome: most successful student at eliciting restricted outputs from frontier language models across several hazard categories.
+* **National finalist (top 10 schools in Italy)**, Italian mathematical logic team competition, Cesenatico, with Liceo Scientifico Guido Castelnuovo, Florence.
+
+Work experience
+======
+* **Sales associate**, MediaWorld, Florence, Jun 2022 – Jun 2023
+* **Private tutor in mathematics** for middle and high school students
+
+Languages
+======
+* **Italian:** native
+* **English:** B2 (Cambridge First Certificate); MSc taught entirely in English
+* **Spanish:** basic
