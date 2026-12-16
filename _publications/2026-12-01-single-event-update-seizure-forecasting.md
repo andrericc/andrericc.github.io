@@ -2,7 +2,7 @@
 title: "Seizure coverage and warning burden after a single-event update of scalp EEG models"
 collection: publications
 category: underreview
-permalink: /publication/single-event-update-seizure-forecasting
+permalink: /publication/single-event-update-seizure-forecasting/
 excerpt: 'When a new patient starts EEG monitoring, can a model trained on other patients be improved using their first recorded seizure? A strict chronological replay on CHB-MIT that reports seizure coverage together with warning burden.'
 date: 2026-12-01
 citation: 'G. Scarponi, A. Ricci, I. E. Tibermacine, C. Napoli. &quot;Seizure coverage and warning burden after a single-event update of scalp EEG models.&quot; <i>Under review</i>.'
